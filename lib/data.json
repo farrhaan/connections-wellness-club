@@ -1,0 +1,428 @@
+{
+  "site": {
+    "name": "Connections",
+    "tagline": "Wellness Club",
+    "description": "Helping young entrepreneurs build confidence, refine their presence, and join educational networking experiences that create meaningful business relationships.",
+    "email": "hello@theconnections.com",
+    "phone": "+1 (555) 012-3456",
+    "instagram": "https://instagram.com/theconnections",
+    "linkedin": "https://linkedin.com/company/theconnections"
+  },
+  "nav": {
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Educational Events", "href": "/events" },
+      { "label": "Grooming & Presence", "href": "/grooming" },
+      { "label": "Mindset & Wellness", "href": "/mindset" },
+      { "label": "About", "href": "/#about" }
+    ],
+    "cta": { "label": "Join Next Event", "href": "/events" }
+  },
+  "home": {
+    "hero": {
+      "headline": "Prepare Before You Connect.",
+      "subheadline": "Helping young entrepreneurs build confidence, refine their presence, and join educational networking experiences that create meaningful business relationships.",
+      "primaryCta": { "label": "Explore Upcoming Events", "href": "/events" },
+      "secondaryCta": { "label": "Start Your Preparation", "href": "/grooming" }
+    },
+    "whyDifferent": {
+      "label": "Why We're Different",
+      "headline": "Networking success starts before entering the room.",
+      "body": "Most people walk into networking events unprepared. We believe your most valuable connections are made through deliberate preparation — refining how you present yourself, strengthening your mindset, and showing up with clarity and confidence.",
+      "stats": [
+        { "value": "500+", "label": "Founders Prepared" },
+        { "value": "80+", "label": "Events Hosted" },
+        { "value": "94%", "label": "Report Greater Confidence" },
+        { "value": "3x", "label": "More Meaningful Connections" }
+      ]
+    },
+    "pillars": [
+      {
+        "id": "prepare",
+        "icon": "star",
+        "label": "Prepare",
+        "title": "Grooming & Presence",
+        "description": "Personal branding, executive style, grooming, body language, communication, and elevator pitch coaching.",
+        "cta": { "label": "Explore Preparation", "href": "/grooming" }
+      },
+      {
+        "id": "strengthen",
+        "icon": "heart",
+        "label": "Strengthen",
+        "title": "Mindset & Wellness",
+        "description": "Confidence building, social anxiety, founder resilience, mental preparation, and burnout prevention.",
+        "cta": { "label": "Explore Mindset", "href": "/mindset" }
+      },
+      {
+        "id": "connect",
+        "icon": "users",
+        "label": "Connect",
+        "title": "Educational Events",
+        "description": "Masterminds, workshops, skill sharing sessions, and curated founder networking experiences.",
+        "cta": { "label": "View Events", "href": "/events" }
+      }
+    ],
+    "featuredEvents": [
+      {
+        "id": "1",
+        "date": "August 14, 2026",
+        "time": "6:00 PM – 9:00 PM",
+        "type": "Mastermind",
+        "title": "Founder Mindset Mastermind",
+        "description": "A small-group session for early-stage founders to tackle real business challenges with structured peer support.",
+        "location": "New York, NY"
+      },
+      {
+        "id": "2",
+        "date": "August 22, 2026",
+        "time": "10:00 AM – 1:00 PM",
+        "type": "Workshop",
+        "title": "Executive Presence Workshop",
+        "description": "Learn the fundamentals of executive style, grooming, and body language in this hands-on intensive.",
+        "location": "Virtual"
+      },
+      {
+        "id": "3",
+        "date": "September 6, 2026",
+        "time": "5:30 PM – 8:00 PM",
+        "type": "Networking",
+        "title": "Community Mixer — Fall Edition",
+        "description": "A relaxed, curated mixer for founders to build genuine relationships in a welcoming environment.",
+        "location": "Brooklyn, NY"
+      }
+    ],
+    "testimonials": [
+      {
+        "id": "1",
+        "quote": "Connections helped me walk into my first industry event with confidence instead of dread. The preparation was everything.",
+        "name": "Amara O.",
+        "title": "Founder, Bloom Creative"
+      },
+      {
+        "id": "2",
+        "quote": "The mindset session before our pitch event was transformational. I finally understood how to manage my social anxiety as a founder.",
+        "name": "James T.",
+        "title": "Co-founder, NorthStack"
+      },
+      {
+        "id": "3",
+        "quote": "I've attended a dozen networking events. None of them prepared me for the room like Connections did.",
+        "name": "Priya M.",
+        "title": "Founder, Sola Studio"
+      }
+    ],
+    "about": {
+      "headline": "Built by Founders, for Founders.",
+      "story": "Connections was born from a simple observation: talented young entrepreneurs were walking into rooms they weren't prepared for — not because they lacked ideas, but because no one had equipped them with the tools to show up fully. We exist to close that gap.",
+      "mission": "Our mission is to help emerging founders prepare, connect, and grow — building the confidence, presence, and relationships that move careers and companies forward.",
+      "timeline": [
+        { "step": "Prepare", "description": "Develop your presence, communication, and professional identity." },
+        { "step": "Connect", "description": "Attend curated events designed for meaningful introductions." },
+        { "step": "Grow", "description": "Build lasting relationships that accelerate your journey." }
+      ],
+      "values": [
+        { "title": "Authenticity", "description": "We believe genuine connection starts with knowing who you are." },
+        { "title": "Preparation", "description": "Success in the room starts long before you arrive." },
+        { "title": "Community", "description": "The right network changes everything." },
+        { "title": "Wellness", "description": "Your mental health is your most important business asset." }
+      ]
+    }
+  },
+  "events": {
+    "hero": {
+      "label": "Educational Events",
+      "headline": "Learn Together. Connect Deeply.",
+      "body": "Our events are designed for collaborative learning, genuine introductions, and the kind of conversations that actually move things forward."
+    },
+    "formats": [
+      {
+        "id": "masterminds",
+        "title": "Founder Masterminds",
+        "description": "Small groups of 6–10 founders solving real business challenges with structured peer support and facilitated discussion.",
+        "icon": "brain"
+      },
+      {
+        "id": "skillshare",
+        "title": "Skill Share Sessions",
+        "description": "Expert-led, practical workshops where founders gain actionable skills they can apply immediately.",
+        "icon": "lightbulb"
+      },
+      {
+        "id": "speed",
+        "title": "Speed Collaboration",
+        "description": "Structured, time-boxed introductions that help founders discover aligned opportunities quickly.",
+        "icon": "zap"
+      },
+      {
+        "id": "mixers",
+        "title": "Community Mixers",
+        "description": "Relaxed, curated social events designed to build organic relationships in a warm, welcoming environment.",
+        "icon": "coffee"
+      }
+    ],
+    "upcomingEvents": [
+      {
+        "id": "e1",
+        "category": "Mastermind",
+        "format": "In-person",
+        "date": "August 14, 2026",
+        "duration": "3 hours",
+        "capacity": "10 seats",
+        "title": "Founder Mindset Mastermind",
+        "description": "Tackle your most pressing business challenge with a small group of peers. Each founder shares a problem; the group helps solve it.",
+        "location": "New York, NY",
+        "image": "/images/event-mastermind.jpg"
+      },
+      {
+        "id": "e2",
+        "category": "Workshop",
+        "format": "Virtual",
+        "date": "August 22, 2026",
+        "duration": "3 hours",
+        "capacity": "30 seats",
+        "title": "Executive Presence Workshop",
+        "description": "A hands-on intensive covering executive style, grooming fundamentals, body language, and how to command a room.",
+        "location": "Online",
+        "image": "/images/event-workshop.jpg"
+      },
+      {
+        "id": "e3",
+        "category": "Networking",
+        "format": "In-person",
+        "date": "September 6, 2026",
+        "duration": "2.5 hours",
+        "capacity": "50 seats",
+        "title": "Community Mixer — Fall Edition",
+        "description": "A curated, relaxed mixer where founders can build genuine relationships and rediscover the joy of meaningful networking.",
+        "location": "Brooklyn, NY",
+        "image": "/images/event-mixer.jpg"
+      },
+      {
+        "id": "e4",
+        "category": "Workshop",
+        "format": "Workshops",
+        "date": "September 18, 2026",
+        "duration": "2 hours",
+        "capacity": "20 seats",
+        "title": "Elevator Pitch Lab",
+        "description": "Craft, refine, and practice your 30-second introduction in a safe, structured environment with expert feedback.",
+        "location": "Online",
+        "image": "/images/event-pitch.jpg"
+      },
+      {
+        "id": "e5",
+        "category": "Speed Collaboration",
+        "format": "In-person",
+        "date": "October 2, 2026",
+        "duration": "2 hours",
+        "capacity": "40 seats",
+        "title": "Speed Collaboration Night",
+        "description": "Meet 10+ founders in one evening through structured, time-boxed introductions designed to surface real alignment.",
+        "location": "Manhattan, NY",
+        "image": "/images/event-speed.jpg"
+      },
+      {
+        "id": "e6",
+        "category": "Mastermind",
+        "format": "Masterminds",
+        "date": "October 14, 2026",
+        "duration": "3 hours",
+        "capacity": "8 seats",
+        "title": "Revenue & Growth Mastermind",
+        "description": "A focused session for founders at the growth stage to work through revenue challenges with peer accountability.",
+        "location": "New York, NY",
+        "image": "/images/event-revenue.jpg"
+      }
+    ],
+    "filters": ["All", "In-person", "Virtual", "Workshops", "Masterminds"]
+  },
+  "grooming": {
+    "hero": {
+      "label": "Grooming & Presence",
+      "headline": "Align Your Outer World With Your Inner Ambition.",
+      "body": "How you show up matters. We help founders build a professional presence that reflects the quality of their thinking and the strength of their character."
+    },
+    "services": [
+      {
+        "id": "visual-branding",
+        "title": "Visual Branding & Executive Style",
+        "description": "Develop a wardrobe, grooming routine, and personal color palette that projects confidence and authority without losing your authentic voice.",
+        "details": ["Wardrobe curation", "Grooming fundamentals", "Color & fit strategy", "Personal brand alignment"]
+      },
+      {
+        "id": "body-language",
+        "title": "Body Language & Room Presence",
+        "description": "Master the non-verbal signals that shape how others perceive and remember you — from eye contact and posture to handshakes and movement.",
+        "details": ["Eye contact confidence", "Posture & movement", "Handshake & greeting mastery", "Confident room entry"]
+      },
+      {
+        "id": "voice",
+        "title": "Voice & Communication",
+        "description": "Speak with clarity, intention, and warmth. Develop the pacing, tone, and active listening skills that make every conversation memorable.",
+        "details": ["Vocal projection & pacing", "Tone calibration", "Active listening", "Storytelling fundamentals"]
+      },
+      {
+        "id": "elevator-pitch",
+        "title": "Elevator Pitch Workshop",
+        "description": "Craft, refine, and practice a memorable 30-second introduction that opens doors and invites deeper conversation.",
+        "details": ["Pitch structure framework", "Personal narrative", "Practice & feedback rounds", "Adaptation for context"]
+      },
+      {
+        "id": "simulation",
+        "title": "Professional Networking Simulation",
+        "description": "Experience a mock networking environment with real-time guidance and structured debrief to build practical confidence.",
+        "details": ["Simulated event entry", "Live coaching feedback", "Debrief & improvement plan", "Repeated practice cycles"]
+      },
+      {
+        "id": "brand-audit",
+        "title": "Personal Brand Audit",
+        "description": "A one-on-one review of your LinkedIn profile, in-person presentation, and networking goals — followed by a clear action plan.",
+        "details": ["LinkedIn profile review", "Bio & headline refinement", "Networking goal setting", "Written action plan"]
+      }
+    ],
+    "process": [
+      { "step": "01", "title": "Discover", "description": "We assess where you are — your current presentation, communication style, and blind spots." },
+      { "step": "02", "title": "Refine", "description": "We work together to build the specific skills, habits, and aesthetic that align with your goals." },
+      { "step": "03", "title": "Practice", "description": "You apply what you've learned in simulated and real environments with guided feedback." },
+      { "step": "04", "title": "Attend Confidently", "description": "You walk into every room prepared — with presence, clarity, and genuine confidence." }
+    ],
+    "benefits": [
+      { "title": "Increased Confidence", "description": "Feel grounded and self-assured in any professional setting." },
+      { "title": "Strong First Impressions", "description": "Make an immediate and lasting impact from the moment you enter." },
+      { "title": "Clear Communication", "description": "Express your ideas with precision, warmth, and credibility." },
+      { "title": "Better Networking Outcomes", "description": "Leave every event with meaningful contacts and follow-up opportunities." }
+    ],
+    "coaches": [
+      {
+        "id": "c1",
+        "name": "Serena Voss",
+        "title": "Executive Presence Coach",
+        "bio": "Former corporate stylist and communications consultant with 12 years helping leaders present their best selves.",
+        "specialties": ["Visual branding", "Body language", "Communication"]
+      },
+      {
+        "id": "c2",
+        "name": "Marcus Ellington",
+        "title": "Personal Brand Strategist",
+        "bio": "Founder and brand consultant who has helped over 200 entrepreneurs build compelling professional identities.",
+        "specialties": ["Personal branding", "LinkedIn optimization", "Elevator pitch"]
+      },
+      {
+        "id": "c3",
+        "name": "Naomi Chen",
+        "title": "Communication & Voice Coach",
+        "bio": "Speech coach and workshop facilitator specializing in authentic storytelling and confident public speaking.",
+        "specialties": ["Voice & tone", "Storytelling", "Pitch coaching"]
+      }
+    ]
+  },
+  "mindset": {
+    "hero": {
+      "label": "Mindset & Wellness",
+      "headline": "Build Calm Confidence Before Every Opportunity.",
+      "body": "The most prepared founders are also the most grounded ones. We help you develop the mental resilience, emotional intelligence, and inner clarity to show up powerfully — every time."
+    },
+    "pillars": [
+      {
+        "id": "social-confidence",
+        "title": "Social Confidence",
+        "description": "Practical tools and reframes to overcome networking anxiety and walk into any room with ease.",
+        "icon": "smile"
+      },
+      {
+        "id": "imposter-syndrome",
+        "title": "Imposter Syndrome",
+        "description": "Build genuine self-belief and develop a healthier, more compassionate internal dialogue.",
+        "icon": "shield"
+      },
+      {
+        "id": "mental-priming",
+        "title": "Mental Priming",
+        "description": "Breathwork, visualization, and pre-event routines that put you in your optimal mental state.",
+        "icon": "wind"
+      },
+      {
+        "id": "founder-wellness",
+        "title": "Founder Wellness",
+        "description": "Sustainable performance strategies — managing stress, preventing burnout, and maintaining energy.",
+        "icon": "leaf"
+      },
+      {
+        "id": "emotional-intelligence",
+        "title": "Emotional Intelligence",
+        "description": "Develop deeper listening, genuine empathy, and the ability to hold space for authentic conversations.",
+        "icon": "heart"
+      },
+      {
+        "id": "reflection",
+        "title": "Reflection & Growth",
+        "description": "Post-event review frameworks, habit-building templates, and guided journals for continuous improvement.",
+        "icon": "book"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r1",
+        "type": "Audio Guide",
+        "title": "Pre-Event Breathing Practice",
+        "description": "A 10-minute guided breathwork session to calm nerves and centre your focus before any networking event.",
+        "status": "Coming Soon"
+      },
+      {
+        "id": "r2",
+        "type": "PDF",
+        "title": "Founder Confidence Workbook",
+        "description": "A structured workbook for identifying your confidence blockers and building new mental frameworks.",
+        "status": "Coming Soon"
+      },
+      {
+        "id": "r3",
+        "type": "Checklist",
+        "title": "Pre-Event Preparation Checklist",
+        "description": "Your complete checklist for showing up mentally, physically, and professionally prepared.",
+        "status": "Coming Soon"
+      },
+      {
+        "id": "r4",
+        "type": "Journal",
+        "title": "Post-Event Reflection Journal",
+        "description": "Guided prompts to help you extract lessons, celebrate wins, and improve after every event.",
+        "status": "Coming Soon"
+      },
+      {
+        "id": "r5",
+        "type": "Audio Guide",
+        "title": "Imposter Syndrome Reset",
+        "description": "A guided audio session to reframe imposter thoughts and reconnect with your authentic strengths.",
+        "status": "Coming Soon"
+      },
+      {
+        "id": "r6",
+        "type": "PDF",
+        "title": "Founder Burnout Prevention Guide",
+        "description": "Research-backed strategies for sustainable performance and long-term founder wellness.",
+        "status": "Coming Soon"
+      }
+    ]
+  },
+  "footer": {
+    "mission": "We help young entrepreneurs prepare, connect, and grow — building the confidence, presence, and relationships that move careers and companies forward.",
+    "links": {
+      "Platform": [
+        { "label": "Educational Events", "href": "/events" },
+        { "label": "Grooming & Presence", "href": "/grooming" },
+        { "label": "Mindset & Wellness", "href": "/mindset" }
+      ],
+      "Company": [
+        { "label": "About", "href": "/#about" },
+        { "label": "Coaches", "href": "/grooming#coaches" },
+        { "label": "Contact", "href": "/#contact" }
+      ],
+      "Resources": [
+        { "label": "Resource Library", "href": "/mindset#resources" },
+        { "label": "Blog", "href": "#" },
+        { "label": "Newsletter", "href": "#" }
+      ]
+    }
+  }
+}

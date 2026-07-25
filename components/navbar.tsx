@@ -10,7 +10,7 @@ export default function Navbar() {
   const { nav, site } = data
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+    <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 lg:px-10 h-18 flex items-center justify-between gap-8">
         {/* Logo */}
         <Link href="/" className="flex flex-col leading-none group">

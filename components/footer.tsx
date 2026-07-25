@@ -2,9 +2,11 @@ import Link from 'next/link'
 //import { Instagram, Linkedin, Mail } from 'lucide-react'
 import data from '@/lib/data.json'
 import NewsletterForm from '@/components/newsletter-form'
+import Image from 'next/image'
 
 export default function Footer() {
   const { footer, site, nav } = data
+
 
   return (
     <footer className="bg-secondary border-t border-border mt-0">
@@ -28,8 +30,7 @@ export default function Footer() {
                 className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors"
                 aria-label="Instagram"
               >
-                {/* <Instagram size={16} /> */}
-                istg
+                <Image src="/images/instagram.svg" alt="Instagram" width={24} height={24} />
               </a>
               <a
                 href={site.linkedin}
@@ -38,16 +39,15 @@ export default function Footer() {
                 className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors"
                 aria-label="LinkedIn"
               >
-                {/* <Instagram size={16} /> */}
-                linkedin
+
+                <Image src="/images/linkedin.svg" alt="LinkedIn" width={24} height={24} />
               </a>
               <a
-                href={`mailto:${site.email}`}
+                href={site.email}
                 className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors"
-                aria-label="Email"
+                aria-label="Facebook"
               >
-                {/* <Instagram size={16} /> */}
-                mail
+                <Image src="/images/facebook.svg" alt="Facebook" width={24} height={24} />
               </a>
             </div>
           </div>
@@ -57,8 +57,8 @@ export default function Footer() {
             <div key={group} className="flex flex-col gap-4">
               <h4 className="font-sans text-xs font-semibold uppercase tracking-[0.15em] text-foreground">{group}</h4>
               <ul className="flex flex-col gap-3">
-                {links.map((link) => (
-                  <li key={link.href}>
+                {links.map((link, key) => (
+                  <li key={key}>
                     <Link
                       href={link.href}
                       className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors"

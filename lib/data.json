@@ -16,7 +16,7 @@
       { "label": "Mindset & Wellness", "href": "/mindset" },
       { "label": "About", "href": "/#about" }
     ],
-    "cta": { "label": "Join Next Event", "href": "/events" }
+    "cta": { "label": "Contact", "href": "/#contact" }
   },
   "home": {
     "hero": {
@@ -415,13 +415,7 @@
       ],
       "Company": [
         { "label": "About", "href": "/#about" },
-        { "label": "Coaches", "href": "/grooming#coaches" },
         { "label": "Contact", "href": "/#contact" }
-      ],
-      "Resources": [
-        { "label": "Resource Library", "href": "/mindset#resources" },
-        { "label": "Blog", "href": "#" },
-        { "label": "Newsletter", "href": "#" }
       ]
     }
   }

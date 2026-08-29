@@ -16,10 +16,10 @@ export default function Home() {
         <HeroSection />
         <WhyDifferentSection />
         <PillarsSection />
-        <FeaturedEventsSection />
+        {/* <FeaturedEventsSection /> */}
         <TestimonialsSection />
         <AboutSection />
-        <ContactSection />
+        <ContactSection/>
       </main>
       <Footer />
     </>

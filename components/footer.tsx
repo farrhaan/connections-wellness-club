@@ -72,13 +72,13 @@ export default function Footer() {
           ))}
 
           {/* Newsletter */}
-          <div className="flex flex-col gap-4">
+          {/* <div className="flex flex-col gap-4">
             <h4 className="font-sans text-xs font-semibold uppercase tracking-[0.15em] text-foreground">Newsletter</h4>
             <p className="font-sans text-sm text-muted-foreground leading-relaxed">
               Insights for founders on presence, mindset, and connection.
             </p>
             <NewsletterForm />
-          </div>
+          </div> */}
         </div>
 
         {/* Bottom bar */}
@@ -87,8 +87,8 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Connections Wellness Club. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
-            <Link href="#" className="font-sans text-xs text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
-            <Link href="#" className="font-sans text-xs text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
+            <Link href="#" className="disabled font-sans text-xs text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
+            <Link href="#" className="disabled font-sans text-xs text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>

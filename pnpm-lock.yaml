@@ -13,9 +13,6 @@ importers:
       "@base-ui/react":
         specifier: ^1.5.0
         version: 1.5.0(@date-fns/tz@1.4.1)(@types/react@19.2.14)(date-fns@4.1.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      "@next/font":
-        specifier: ^14.2.15
-        version: 14.2.15(next@16.2.6(@babel/core@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -725,14 +722,6 @@ packages:
       {
         integrity: sha512-gd8HoHN4ufj73WmR3JmVolrpJR47ILK6LouP5xElPglaVxir6e1a7VzvTvDWkOoPXT9rkkTzyCxBu4yeZfZwcw==,
       }
-
-  "@next/font@14.2.15":
-    resolution:
-      {
-        integrity: sha512-QopYhBmCDDrNDynbi+ZD1hDZXmQXVFo7TmAFp4DQgO/kogz1OLbQ92hPigJbj572eZ3GaaVxNIyYVn3/eAsehg==,
-      }
-    peerDependencies:
-      next: "*"
 
   "@next/swc-darwin-arm64@16.2.6":
     resolution:
@@ -3804,10 +3793,6 @@ snapshots:
       strict-event-emitter: 0.5.1
 
   "@next/env@16.2.6": {}
-
-  "@next/font@14.2.15(next@16.2.6(@babel/core@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))":
-    dependencies:
-      next: 16.2.6(@babel/core@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
 
   "@next/swc-darwin-arm64@16.2.6":
     optional: true

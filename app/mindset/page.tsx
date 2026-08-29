@@ -4,6 +4,7 @@ import MindsetHero from '@/components/mindset/mindset-hero'
 import WellnessPillars from '@/components/mindset/wellness-pillars'
 import ResourceLibrary from '@/components/mindset/resource-library'
 import MindsetCTA from '@/components/mindset/mindset-cta'
+import ContactSection from '@/components/home/contact-section'
 
 export default function MindsetPage() {
   return (
@@ -14,6 +15,7 @@ export default function MindsetPage() {
         <WellnessPillars />
         <ResourceLibrary />
         <MindsetCTA />
+        <ContactSection />
       </main>
       <Footer />
     </>

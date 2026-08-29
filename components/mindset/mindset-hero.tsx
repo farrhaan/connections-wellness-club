@@ -30,7 +30,7 @@ export default function MindsetHero() {
             {hero.body}
           </p>
           <Link
-            href="#cta"
+            href="#contact"
             className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-sans font-medium hover:opacity-90 transition-opacity w-fit"
           >
             Book a Mindset Session

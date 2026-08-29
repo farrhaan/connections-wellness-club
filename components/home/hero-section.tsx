@@ -10,7 +10,7 @@ export default function HeroSection() {
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/hero.png"
+          src="/images/hero.jpg"
           alt="A confident young professional in a warm, minimalist workspace"
           fill
           className="object-cover object-center"
@@ -38,12 +38,12 @@ export default function HeroSection() {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
-            <Link
+            {/* <Link
               href={hero.primaryCta.href}
               className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-sans font-medium hover:opacity-90 transition-opacity duration-200"
             >
               {hero.primaryCta.label}
-            </Link>
+            </Link> */}
             <Link
               href={hero.secondaryCta.href}
               className="inline-flex items-center justify-center rounded-full border border-border bg-background/70 backdrop-blur-sm text-foreground px-7 py-3.5 text-sm font-sans font-medium hover:bg-background transition-colors duration-200"

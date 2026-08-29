@@ -25,10 +25,12 @@ export default function UpcomingEvents() {
   const { upcomingEvents, filters } = data.events
   const [active, setActive] = useState('All')
 
-  const filtered = upcomingEvents.filter((e) => {
-    if (active === 'All') return true
-    return e.format === active || e.category === active
-  })
+  // const filtered = upcomingEvents.filter((e) => {
+  //   if (active === 'All') return true
+  //   return e.format === active || e.category === active
+  // })
+
+  const filtered: any[] = []
 
   return (
     <section className="py-24 lg:py-32 bg-background">
@@ -49,11 +51,10 @@ export default function UpcomingEvents() {
             <button
               key={f}
               onClick={() => setActive(f)}
-              className={`rounded-full px-5 py-2 text-sm font-sans font-medium border transition-all duration-200 ${
-                active === f
+              className={`rounded-full px-5 py-2 text-sm font-sans font-medium border transition-all duration-200 ${active === f
                   ? 'bg-primary text-primary-foreground border-primary'
                   : 'bg-background text-muted-foreground border-border hover:border-foreground hover:text-foreground'
-              }`}
+                }`}
             >
               {f}
             </button>
@@ -119,7 +120,7 @@ export default function UpcomingEvents() {
 
         {filtered.length === 0 && (
           <div className="text-center py-20">
-            <p className="font-sans text-muted-foreground">No events found for this filter.</p>
+            <p className="font-sans text-muted-foreground">{"No Events Found :("}</p>
           </div>
         )}
       </div>

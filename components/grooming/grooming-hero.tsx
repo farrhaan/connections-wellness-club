@@ -31,7 +31,7 @@ export default function GroomingHero() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <Link
-              href="#coaches"
+              href="#contact"
               className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-sans font-medium hover:opacity-90 transition-opacity"
             >
               Book a Session

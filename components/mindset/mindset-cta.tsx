@@ -17,9 +17,9 @@ export default function MindsetCTA() {
               <button className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 py-4 text-sm font-sans font-medium hover:opacity-90 transition-opacity whitespace-nowrap">
                 Book a Mindset Session
               </button>
-              <p className="font-sans text-xs text-muted-foreground text-center">
+              {/* <p className="font-sans text-xs text-muted-foreground text-center">
                 Complimentary 20-min discovery call included
-              </p>
+              </p> */}
             </div>
           </div>
         </div>

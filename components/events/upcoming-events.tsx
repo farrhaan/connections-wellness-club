@@ -46,20 +46,21 @@ export default function UpcomingEvents() {
         </div>
 
         {/* Filter chips */}
-        <div className="flex flex-wrap gap-2 mb-10">
-          {filters.map((f) => (
-            <button
-              key={f}
-              onClick={() => setActive(f)}
-              className={`rounded-full px-5 py-2 text-sm font-sans font-medium border transition-all duration-200 ${active === f
+        {filtered.length > 0 && (
+          <div className="flex flex-wrap gap-2 mb-10">
+            {filters.map((f) => (
+              <button
+                key={f}
+                onClick={() => setActive(f)}
+                className={`rounded-full px-5 py-2 text-sm font-sans font-medium border transition-all duration-200 ${active === f
                   ? 'bg-primary text-primary-foreground border-primary'
                   : 'bg-background text-muted-foreground border-border hover:border-foreground hover:text-foreground'
-                }`}
-            >
-              {f}
-            </button>
-          ))}
-        </div>
+                  }`}
+              >
+                {f}
+              </button>
+            ))}
+          </div>)}
 
         {/* Event grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -120,7 +121,7 @@ export default function UpcomingEvents() {
 
         {filtered.length === 0 && (
           <div className="text-center py-20">
-            <p className="font-sans text-muted-foreground">{"No Events Found :("}</p>
+            <p className="font-sans text-muted-foreground">{"More Events Coming Soon!"}</p>
           </div>
         )}
       </div>

@@ -32,7 +32,7 @@ export default function Footer() {
               >
                 <Image src="/images/instagram.svg" alt="Instagram" width={24} height={24} />
               </a>
-              <a
+              {/* <a
                 href={site.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -41,13 +41,13 @@ export default function Footer() {
               >
 
                 <Image src="/images/linkedin.svg" alt="LinkedIn" width={24} height={24} />
-              </a>
+              </a> */}
               <a
-                href={site.email}
+                href={"mailto:" + site.email}
                 className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors"
-                aria-label="Facebook"
+                aria-label="Email"
               >
-                <Image src="/images/facebook.svg" alt="Facebook" width={24} height={24} />
+                <Image src="/images/Email.svg" alt="Email" width={24} height={24} />
               </a>
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-14 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-sans text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} Connections Wellness Club. All rights reserved.
+            &copy; {new Date().getFullYear()} Connecxions Wellness Club. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
             <Link href="#" className="disabled font-sans text-xs text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>

@@ -12,7 +12,7 @@ export default function AboutSection() {
           <div className="rounded-3xl overflow-hidden aspect-[4/3] relative">
             <Image
               src="/images/about.png"
-              alt="Connections Wellness Club founder"
+              alt="Connecxions Wellness Club founder"
               fill
               className="object-cover"
             />

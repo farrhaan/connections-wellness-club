@@ -15,7 +15,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Connections Wellness Club',
+  title: 'Connecxions Wellness Club',
   description:
     'Helping young entrepreneurs build confidence, refine their presence, and join educational networking experiences that create meaningful business relationships.',
 }

@@ -9,7 +9,7 @@ export default function EventsHero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/events-hero.png"
-          alt="Founders connecting at a Connections event"
+          alt="Founders connecting at a Connecxions event"
           fill
           className="object-cover object-center"
           priority

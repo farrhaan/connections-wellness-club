@@ -1,12 +1,11 @@
 {
   "site": {
-    "name": "Connections",
+    "name": "Connecxions",
     "tagline": "Wellness Club",
     "description": "Helping young entrepreneurs build confidence, refine their presence, and join educational networking experiences that create meaningful business relationships.",
-    "email": "hello@theconnections.com",
-    "phone": "+1 (555) 012-3456",
-    "instagram": "https://instagram.com/theconnections",
-    "linkedin": "https://linkedin.com/company/theconnections"
+    "email": "info@theconnecxions.com",
+    "phone": "+1 (647) 621-5960",
+    "instagram": "https://www.instagram.com/theconnecxions"
   },
   "nav": {
     "links": [
@@ -94,7 +93,7 @@
     "testimonials": [
       {
         "id": "1",
-        "quote": "Connections helped me walk into my first industry event with confidence instead of dread. The preparation was everything.",
+        "quote": "Connecxions helped me walk into my first industry event with confidence instead of dread. The preparation was everything.",
         "name": "Amara O.",
         "title": "Founder, Bloom Creative"
       },
@@ -106,25 +105,46 @@
       },
       {
         "id": "3",
-        "quote": "I've attended a dozen networking events. None of them prepared me for the room like Connections did.",
+        "quote": "I've attended a dozen networking events. None of them prepared me for the room like Connecxions did.",
         "name": "Priya M.",
         "title": "Founder, Sola Studio"
       }
     ],
     "about": {
       "headline": "Built by Founders, for Founders.",
-      "story": "Connections was born from a simple observation: talented young entrepreneurs were walking into rooms they weren't prepared for — not because they lacked ideas, but because no one had equipped them with the tools to show up fully. We exist to close that gap.",
+      "story": "Connecxions was born from a simple observation: talented young entrepreneurs were walking into rooms they weren't prepared for — not because they lacked ideas, but because no one had equipped them with the tools to show up fully. We exist to close that gap.",
       "mission": "Our mission is to help emerging founders prepare, connect, and grow — building the confidence, presence, and relationships that move careers and companies forward.",
       "timeline": [
-        { "step": "Prepare", "description": "Develop your presence, communication, and professional identity." },
-        { "step": "Connect", "description": "Attend curated events designed for meaningful introductions." },
-        { "step": "Grow", "description": "Build lasting relationships that accelerate your journey." }
+        {
+          "step": "Prepare",
+          "description": "Develop your presence, communication, and professional identity."
+        },
+        {
+          "step": "Connect",
+          "description": "Attend curated events designed for meaningful introductions."
+        },
+        {
+          "step": "Grow",
+          "description": "Build lasting relationships that accelerate your journey."
+        }
       ],
       "values": [
-        { "title": "Authenticity", "description": "We believe genuine connection starts with knowing who you are." },
-        { "title": "Preparation", "description": "Success in the room starts long before you arrive." },
-        { "title": "Community", "description": "The right network changes everything." },
-        { "title": "Wellness", "description": "Your mental health is your most important business asset." }
+        {
+          "title": "Authenticity",
+          "description": "We believe genuine connection starts with knowing who you are."
+        },
+        {
+          "title": "Preparation",
+          "description": "Success in the room starts long before you arrive."
+        },
+        {
+          "title": "Community",
+          "description": "The right network changes everything."
+        },
+        {
+          "title": "Wellness",
+          "description": "Your mental health is your most important business asset."
+        }
       ]
     }
   },
@@ -247,50 +267,108 @@
         "id": "visual-branding",
         "title": "Visual Branding & Executive Style",
         "description": "Develop a wardrobe, grooming routine, and personal color palette that projects confidence and authority without losing your authentic voice.",
-        "details": ["Wardrobe curation", "Grooming fundamentals", "Color & fit strategy", "Personal brand alignment"]
+        "details": [
+          "Wardrobe curation",
+          "Grooming fundamentals",
+          "Color & fit strategy",
+          "Personal brand alignment"
+        ]
       },
       {
         "id": "body-language",
         "title": "Body Language & Room Presence",
         "description": "Master the non-verbal signals that shape how others perceive and remember you — from eye contact and posture to handshakes and movement.",
-        "details": ["Eye contact confidence", "Posture & movement", "Handshake & greeting mastery", "Confident room entry"]
+        "details": [
+          "Eye contact confidence",
+          "Posture & movement",
+          "Handshake & greeting mastery",
+          "Confident room entry"
+        ]
       },
       {
         "id": "voice",
         "title": "Voice & Communication",
         "description": "Speak with clarity, intention, and warmth. Develop the pacing, tone, and active listening skills that make every conversation memorable.",
-        "details": ["Vocal projection & pacing", "Tone calibration", "Active listening", "Storytelling fundamentals"]
+        "details": [
+          "Vocal projection & pacing",
+          "Tone calibration",
+          "Active listening",
+          "Storytelling fundamentals"
+        ]
       },
       {
         "id": "elevator-pitch",
         "title": "Elevator Pitch Workshop",
         "description": "Craft, refine, and practice a memorable 30-second introduction that opens doors and invites deeper conversation.",
-        "details": ["Pitch structure framework", "Personal narrative", "Practice & feedback rounds", "Adaptation for context"]
+        "details": [
+          "Pitch structure framework",
+          "Personal narrative",
+          "Practice & feedback rounds",
+          "Adaptation for context"
+        ]
       },
       {
         "id": "simulation",
         "title": "Professional Networking Simulation",
         "description": "Experience a mock networking environment with real-time guidance and structured debrief to build practical confidence.",
-        "details": ["Simulated event entry", "Live coaching feedback", "Debrief & improvement plan", "Repeated practice cycles"]
+        "details": [
+          "Simulated event entry",
+          "Live coaching feedback",
+          "Debrief & improvement plan",
+          "Repeated practice cycles"
+        ]
       },
       {
         "id": "brand-audit",
         "title": "Personal Brand Audit",
         "description": "A one-on-one review of your LinkedIn profile, in-person presentation, and networking goals — followed by a clear action plan.",
-        "details": ["LinkedIn profile review", "Bio & headline refinement", "Networking goal setting", "Written action plan"]
+        "details": [
+          "LinkedIn profile review",
+          "Bio & headline refinement",
+          "Networking goal setting",
+          "Written action plan"
+        ]
       }
     ],
     "process": [
-      { "step": "01", "title": "Discover", "description": "We assess where you are — your current presentation, communication style, and blind spots." },
-      { "step": "02", "title": "Refine", "description": "We work together to build the specific skills, habits, and aesthetic that align with your goals." },
-      { "step": "03", "title": "Practice", "description": "You apply what you've learned in simulated and real environments with guided feedback." },
-      { "step": "04", "title": "Attend Confidently", "description": "You walk into every room prepared — with presence, clarity, and genuine confidence." }
+      {
+        "step": "01",
+        "title": "Discover",
+        "description": "We assess where you are — your current presentation, communication style, and blind spots."
+      },
+      {
+        "step": "02",
+        "title": "Refine",
+        "description": "We work together to build the specific skills, habits, and aesthetic that align with your goals."
+      },
+      {
+        "step": "03",
+        "title": "Practice",
+        "description": "You apply what you've learned in simulated and real environments with guided feedback."
+      },
+      {
+        "step": "04",
+        "title": "Attend Confidently",
+        "description": "You walk into every room prepared — with presence, clarity, and genuine confidence."
+      }
     ],
     "benefits": [
-      { "title": "Increased Confidence", "description": "Feel grounded and self-assured in any professional setting." },
-      { "title": "Strong First Impressions", "description": "Make an immediate and lasting impact from the moment you enter." },
-      { "title": "Clear Communication", "description": "Express your ideas with precision, warmth, and credibility." },
-      { "title": "Better Networking Outcomes", "description": "Leave every event with meaningful contacts and follow-up opportunities." }
+      {
+        "title": "Increased Confidence",
+        "description": "Feel grounded and self-assured in any professional setting."
+      },
+      {
+        "title": "Strong First Impressions",
+        "description": "Make an immediate and lasting impact from the moment you enter."
+      },
+      {
+        "title": "Clear Communication",
+        "description": "Express your ideas with precision, warmth, and credibility."
+      },
+      {
+        "title": "Better Networking Outcomes",
+        "description": "Leave every event with meaningful contacts and follow-up opportunities."
+      }
     ],
     "coaches": [
       {
@@ -305,7 +383,11 @@
         "name": "Marcus Ellington",
         "title": "Personal Brand Strategist",
         "bio": "Founder and brand consultant who has helped over 200 entrepreneurs build compelling professional identities.",
-        "specialties": ["Personal branding", "LinkedIn optimization", "Elevator pitch"]
+        "specialties": [
+          "Personal branding",
+          "LinkedIn optimization",
+          "Elevator pitch"
+        ]
       },
       {
         "id": "c3",
